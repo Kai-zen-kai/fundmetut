@@ -1,66 +1,37 @@
-## Foundry
+Deployment
+1. Local Network (Anvil)
+This deploys to a local simulated blockchain.
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+2. Testnet (Sepolia)
+Setup:
+You need to create a .env file in the root directory:
 
-Foundry consists of:
+Deploy:
+If you have make installed, you can simply run:
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+Or using standard Forge:
 
-## Documentation
+📂 Project Structure
+src/ - The smart contracts (FundMe.sol, PriceConverter.sol)
 
-https://book.getfoundry.sh/
+test/ - Unit and Integration tests
 
-## Usage
+script/ - Deployment scripts
 
-### Build
+lib/ - Dependencies (Chainlink, Foundry-Devops)
 
-```shell
-$ forge build
-```
+🤝 Contributing
+Fork the Project
 
-### Test
+Create your Feature Branch (git checkout -b feature/AmazingFeature)
 
-```shell
-$ forge test
-```
+Commit your Changes (git commit -m 'Add some AmazingFeature')
 
-### Format
+Push to the Branch (git push origin feature/AmazingFeature)
 
-```shell
-$ forge fmt
-```
+Open a Pull Request
 
-### Gas Snapshots
+📄 License
+Distributed under the MIT License. See LICENSE for more information.
 
-```shell
-$ forge snapshot
-```
-
-### Anvil
-
-```shell
-$ anvil
-```
-
-### Deploy
-
-```shell
-$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
-
-### Cast
-
-```shell
-$ cast <subcommand>
-```
-
-### Help
-
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
-```
+This project is part of the Cyfrin Updraft / Patrick Collins Foundry Course.
